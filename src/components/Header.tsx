@@ -6,11 +6,11 @@ const Header = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
 
   const navLinks = [
-    { href: "#inicio", label: "Início" },
-    { href: "#servicos", label: "Serviços" },
-    { href: "#portfolio", label: "Portfólio" },
-    { href: "#sobre", label: "Sobre" },
-    { href: "#contato", label: "Contato" },
+    { href: "#inicio", label: "Home" },
+    { href: "#servicos", label: "Services" },
+    { href: "#portfolio", label: "Portfolio" },
+    { href: "#sobre", label: "About" },
+    { href: "#contato", label: "Contact" },
   ];
 
   return (
@@ -20,10 +20,10 @@ const Header = () => {
           {/* Logo */}
           <a href="#inicio" className="flex items-center gap-3 group">
             <div className="w-10 h-10 rounded-lg overflow-hidden bg-white/5 p-1 border border-white/10">
-              <img src="/logo.png" alt="Logo Davi" className="w-full h-full object-contain" />
+              <img src="/logo.png" alt="Davi Logo" className="w-full h-full object-contain" />
             </div>
             <span className="font-heading text-base sm:text-lg md:text-xl font-bold text-foreground truncate max-w-[180px] xs:max-w-[250px] sm:max-w-none">
-              Davi - Elétrica & Segurança
+              Davi - Electrical & Security
             </span>
           </a>
 
@@ -43,7 +43,7 @@ const Header = () => {
           {/* CTA Button */}
           <div className="hidden md:block">
             <Button variant="outline" size="sm" asChild>
-              <a href="#contato">Solicitar Orçamento</a>
+              <a href="#contato">Request a Quote</a>
             </Button>
           </div>
 
@@ -71,7 +71,7 @@ const Header = () => {
                 </a>
               ))}
               <Button variant="outline" size="sm" asChild className="w-fit">
-                <a href="#contato">Solicitar Orçamento</a>
+                <a href="#contato">Request a Quote</a>
               </Button>
             </div>
           </nav>

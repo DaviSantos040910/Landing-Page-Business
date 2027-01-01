@@ -4,7 +4,7 @@ const WhatsAppButton = () => {
   // EDITE: Seu número de WhatsApp
   const whatsappNumber = "5589981013110";
   const message = encodeURIComponent(
-    "Olá! Vi seus serviços no site e gostaria de solicitar um orçamento."
+    "Hello! I saw your services on the website and would like to request a quote."
   );
 
   return (
@@ -16,7 +16,7 @@ const WhatsAppButton = () => {
       style={{
         boxShadow: "0 0 20px hsl(142 70% 45% / 0.5)",
       }}
-      aria-label="Contato via WhatsApp"
+      aria-label="Contact via WhatsApp"
     >
       <MessageCircle className="w-7 h-7" />
     </a>

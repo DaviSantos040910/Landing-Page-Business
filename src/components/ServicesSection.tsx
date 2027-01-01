@@ -5,54 +5,54 @@ const ServicesSection = () => {
   const electricalServices = [
     {
       icon: Lightbulb,
-      title: "Instalações Elétricas",
-      description: "Instalação completa de sistemas elétricos residenciais e prediais, incluindo automação, força e iluminação.",
+      title: "Electrical Installations",
+      description: "Complete electrical installations for homes and buildings, including automation, power, and lighting.",
     },
     {
       icon: Cable,
-      title: "Manutenção Preventiva",
-      description: "Revisão e manutenção do sistema elétrico para evitar problemas e garantir segurança.",
+      title: "Preventive Maintenance",
+      description: "Electrical system inspections and maintenance to prevent problems and ensure safety.",
     },
     {
       icon: Zap,
-      title: "Quadro de Distribuição",
-      description: "Instalação e adequação de quadros elétricos conforme normas da ABNT.",
+      title: "Distribution Board",
+      description: "Installation and upgrades of electrical panels in accordance with ABNT standards.",
     },
     {
       icon: AlertTriangle,
-      title: "Reparos Emergenciais",
-      description: "Atendimento rápido para curtos-circuitos, quedas de energia e problemas urgentes.",
+      title: "Emergency Repairs",
+      description: "Fast assistance for short circuits, power outages, and urgent electrical issues.",
     },
   ];
 
   const automationServices = [
     {
       icon: Wifi,
-      title: "Automação Residencial",
-      description: "Controle inteligente de iluminação, portões, cortinas e dispositivos pelo smartphone.",
+      title: "Home Automation",
+      description: "Smart control of lighting, gates, curtains, and devices from your smartphone.",
     },
     {
       icon: Droplets,
-      title: "Bombas D'Água Automatizadas",
-      description: "Instalação e automação de bombas d'água com sensores de nível e controle automático.",
+      title: "Automated Water Pumps",
+      description: "Water pump installation and automation with level sensors and automatic controls.",
     },
   ];
 
   const securityServices = [
     {
       icon: Camera,
-      title: "Câmeras de Segurança",
-      description: "Monitoramento por CFTV em alta definição com acesso remoto 24h pelo seu smartphone.",
+      title: "Security Cameras",
+      description: "High-definition CCTV monitoring with 24/7 remote access from your smartphone.",
     },
     {
       icon: Shield,
-      title: "Alarmes Monitorados",
-      description: "Sistemas de alarme inteligentes com sensores inteligentes e notificação imediata.",
+      title: "Monitored Alarms",
+      description: "Smart alarm systems with intelligent sensors and instant notifications.",
     },
     {
       icon: Home,
-      title: "Controle de Acesso",
-      description: "Tecnologia de ponta com fechaduras digitais e interfonia para sua total segurança.",
+      title: "Access Control",
+      description: "Advanced digital locks and intercom systems for complete peace of mind.",
     },
   ];
 
@@ -64,15 +64,15 @@ const ServicesSection = () => {
         {/* Section Header */}
         <div className="text-center mb-16">
           <span className="inline-block px-4 py-1 rounded-full bg-primary/10 text-primary text-sm font-medium mb-4">
-            Nossos Serviços
+            Our Services
           </span>
           <h2 className="text-3xl md:text-5xl font-heading font-bold text-foreground mb-4">
-            O que Posso Fazer por Você
+            What I Can Do for You
           </h2>
             <p className="text-muted-foreground max-w-2xl mx-auto">
-                Sou eletricista residencial e predial com experiência no mercado. 
-                Realizo instalações de sistemas de segurança avançados, 
-                sempre trabalhando com qualidade e rigor técnico.
+                I am an experienced electrician specializing in homes and buildings. 
+                I install advanced security systems, 
+                always focusing on quality and technical precision.
             </p>
         </div>
 
@@ -83,7 +83,7 @@ const ServicesSection = () => {
               <Zap className="w-6 h-6 text-primary" />
             </div>
             <h3 className="text-2xl font-heading font-semibold text-foreground">
-              Serviços Elétricos
+              Electrical Services
             </h3>
           </div>
           
@@ -116,7 +116,7 @@ const ServicesSection = () => {
               <Wifi className="w-6 h-6 text-accent-foreground" />
             </div>
             <h3 className="text-2xl font-heading font-semibold text-foreground">
-              Automação & Bombas D'Água
+              Automation & Water Pumps
             </h3>
           </div>
           
@@ -149,7 +149,7 @@ const ServicesSection = () => {
               <Shield className="w-6 h-6 text-secondary" />
             </div>
             <h3 className="text-2xl font-heading font-semibold text-foreground">
-              Sistemas de Segurança
+              Security Systems
             </h3>
           </div>
           

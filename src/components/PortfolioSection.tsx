@@ -26,57 +26,57 @@ const PortfolioSection = () => {
   const works = [
     {
       id: 1,
-      tag: "Elétrica",
-      title: "Quadro Elétrico Industrial",
-      description: "Montagem técnica de quadro de força industrial, com barramentos dimensionados para alta demanda.",
+      tag: "Electrical",
+      title: "Industrial Electrical Panel",
+      description: "Professional assembly of an industrial power panel, with busbars sized for high-demand applications.",
       image: "/quadro-eletrico-1.jpeg",
       icon: Zap,
     },
     {
       id: 2,
-      tag: "Elétrica",
-      title: "Painel de Energia Geral",
-      description: "Modernização completa de painéis elétricos antigos, eliminando problemas de sobrecarga e garantindo estabilidade energética para o imóvel.",
+      tag: "Electrical",
+      title: "Main Power Panel",
+      description: "Complete modernization of older electrical panels, eliminating overload issues and ensuring a stable power supply for the property.",
       image: "/quadro-eletrico-2.jpeg",
       icon: Zap,
     },
     {
       id: 3,
-      tag: "Segurança",
-      title: "Central de Alarme Monitorada",
-      description: "Configuração de central de alarme de última geração, integrando proteção perimetral e sistemas de alerta remoto via aplicativo.",
+      tag: "Security",
+      title: "Monitored Alarm Control Panel",
+      description: "Setup of a state-of-the-art alarm control panel, integrating perimeter protection and remote alerts through a mobile app.",
       image: "/quadro-alarme-1.jpeg",
       icon: Shield,
     },
     {
       id: 4,
-      tag: "Segurança",
-      title: "Sistema de Alarme Integrado",
-      description: "Montagem de quadros de segurança com backup de energia (UPS/No-break), garantindo funcionamento contínuo mesmo durante quedas de luz.",
+      tag: "Security",
+      title: "Integrated Alarm System",
+      description: "Assembly of security panels with UPS battery backup, ensuring continuous operation even during power outages.",
       image: "/quadro-alarme-2.jpeg",
       icon: Shield,
     },
     {
       id: 5,
-      tag: "Iluminação",
-      title: "Instalação de Luminárias LED",
-      description: "Projeto luminotécnico com instalação precisa de luminárias embutidas, criando ambientes modernos e termicamente eficientes.",
+      tag: "Lighting",
+      title: "LED Light Installation",
+      description: "Lighting design with precise installation of recessed fixtures, creating modern, thermally efficient spaces.",
       image: "/luminaria.jpeg",
       icon: Lightbulb,
     },
     {
       id: 6,
-      tag: "Segurança",
-      title: "Sensores de Presença IVP",
-      description: "Instalação estratégica de sensores de movimento (I-V-P) com tecnologia anti-disparo acidental, ideal para residências com pets.",
+      tag: "Security",
+      title: "PIR Motion Sensors",
+      description: "Strategic installation of passive infrared motion sensors with false-alarm prevention technology, ideal for homes with pets.",
       image: "/sensor.jpeg",
       icon: Shield,
     },
     {
       id: 7,
-      tag: "Monitoramento",
-      title: "Câmeras CFTV em HD",
-      description: "Implantação de sistema de monitoramento profissional por câmeras, com acesso em tempo real e gravação contínua para monitorar seu patrimônio de onde estiver.",
+      tag: "Monitoring",
+      title: "HD CCTV Cameras",
+      description: "Installation of a professional camera monitoring system with real-time access and continuous recording, so you can monitor your property from anywhere.",
       image: "/camera.jpeg",
       icon: Camera,
     },
@@ -88,13 +88,13 @@ const PortfolioSection = () => {
         {/* Section Header */}
         <div className="text-center mb-16 max-w-3xl mx-auto">
           <span className="inline-block px-4 py-1 rounded-full bg-secondary/10 text-secondary text-sm font-medium mb-4">
-            Nosso Portfólio
+            Our Portfolio
           </span>
           <h2 className="text-4xl md:text-6xl font-heading font-bold text-foreground mb-6">
-            Confira Nossos Últimos Trabalhos
+            Explore Our Latest Projects
           </h2>
           <p className="text-muted-foreground text-lg">
-            Soluções executadas com perfeição. Veja nas imagens como transformamos e protegemos cada ambiente.
+            Expertly delivered solutions. See how we transform and protect each space in our project photos.
           </p>
         </div>
 
@@ -142,7 +142,7 @@ const PortfolioSection = () => {
                         href="#contato" 
                         className="inline-flex items-center gap-2 px-6 py-3 bg-white/10 hover:bg-white/20 text-white rounded-full backdrop-blur-sm border border-white/20 transition-all duration-300 group/btn"
                       >
-                        Solicitar Serviço Similar
+                        Request a Similar Service
                         <ExternalLink className="w-4 h-4 transition-transform group-hover/btn:translate-x-1" />
                       </a>
                     </div>
@@ -191,19 +191,19 @@ const PortfolioSection = () => {
 
         {/* Bottom CTA */}
         <div className="mt-20 p-8 rounded-[2rem] bg-gradient-to-r from-primary/10 via-background to-secondary/10 border border-primary/20 text-center max-w-4xl mx-auto shadow-sm">
-          <h4 className="text-2xl font-bold mb-4">Gostou do que viu?</h4>
+          <h4 className="text-2xl font-bold mb-4">Like What You See?</h4>
           <p className="text-muted-foreground mb-8">
-            Estes são apenas alguns exemplos de trabalhos realizados. Cada projeto é tratado com atenção total aos detalhes e foco na qualidade.
+            These are just a few examples of completed projects. Every project receives careful attention to detail and a strong focus on quality.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <a href="#contato" className="px-8 py-4 bg-primary text-primary-foreground rounded-full font-bold hover:glow-primary transition-all">
-              Pedir um Orçamento
+              Get a Quote
             </a>
             <a 
               href="https://wa.me/5589981013110" 
               className="px-8 py-4 bg-secondary text-secondary-foreground rounded-full font-bold hover:glow-secondary transition-all"
             >
-              Falar no WhatsApp
+              Chat on WhatsApp
             </a>
           </div>
         </div>

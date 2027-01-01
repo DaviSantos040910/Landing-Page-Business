@@ -18,22 +18,22 @@ const HeroSection = () => {
         <div className="max-w-4xl mx-auto text-center">
           <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-primary/10 border border-primary/30 mb-8 animate-slide-up">
             <Zap className="w-4 h-4 text-primary" />
-            <span className="text-sm text-primary font-medium">Eletricista Residencial & Segurança</span>
+            <span className="text-sm text-primary font-medium">Residential Electrician & Home Security</span>
           </div>
 
           {/* Main Heading */}
           <h1 className="text-4xl md:text-6xl lg:text-7xl font-heading font-bold text-foreground mb-6 animate-slide-up" style={{ animationDelay: "0.1s" }}>
             {/* EDITE: Seu título principal */}
-            Soluções Elétricas e de{" "}
-            <span className="text-gradient">Segurança</span>{" "}
-            para sua Casa
+            Electrical and{" "}
+            <span className="text-gradient">Security</span>{" "}
+            Solutions for Your Home
           </h1>
 
           {/* Subtitle */}
           <p className="text-lg md:text-xl text-muted-foreground mb-10 max-w-2xl mx-auto animate-slide-up" style={{ animationDelay: "0.2s" }}>
             {/* EDITE: Sua descrição */}
-            Instalações elétricas de qualidade e sistemas de segurança modernos. 
-            Proteja sua família com profissionalismo e tecnologia.
+            Quality electrical installations and modern security systems. 
+            Protect your family with professional expertise and technology.
           </p>
 
           {/* CTA Buttons */}
@@ -41,13 +41,13 @@ const HeroSection = () => {
             <Button variant="hero" size="xl" asChild>
               <a href="#contato">
                 <Zap className="w-5 h-5" />
-                Solicitar Orçamento
+                Request a Quote
               </a>
             </Button>
             <Button variant="outline" size="xl" asChild>
               <a href="#portfolio">
                 <Shield className="w-5 h-5" />
-                Ver Trabalhos
+                View Projects
               </a>
             </Button>
           </div>

@@ -4,23 +4,23 @@ const AboutSection = () => {
   const highlights = [
     {
       icon: Award,
-      title: "Certificado",
-      description: "Profissional certificado e atualizado com as normas técnicas.",
+      title: "Certified",
+      description: "Certified professional with up-to-date knowledge of technical standards.",
     },
     {
       icon: Clock,
-      title: "Pontualidade",
-      description: "Compromisso com prazos e horários acordados.",
+      title: "Punctuality",
+      description: "Committed to agreed deadlines and schedules.",
     },
     {
       icon: Shield,
-      title: "Garantia",
-      description: "Todos os serviços com garantia de qualidade.",
+      title: "Warranty",
+      description: "All services come with a quality guarantee.",
     },
     {
       icon: ThumbsUp,
-      title: "Satisfação",
-      description: "Clientes satisfeitos é nossa maior prioridade.",
+      title: "Satisfaction",
+      description: "Customer satisfaction is our top priority.",
     },
   ];
 
@@ -50,7 +50,7 @@ const AboutSection = () => {
           {/* Content Side */}
           <div>
             <span className="inline-block px-4 py-1 rounded-full bg-primary/10 text-primary text-sm font-medium mb-4">
-              Sobre Mim
+              About Me
             </span>
             
             <h2 className="text-3xl md:text-5xl font-heading font-bold text-foreground mb-6">
@@ -61,18 +61,18 @@ const AboutSection = () => {
             <div className="space-y-4 text-muted-foreground mb-8">
               {/* EDITE: Sua história e experiência */}
               <p>
-                Sou eletricista residencial e predial com experiência no mercado. 
-                Realizo instalações de sistemas de segurança avançados, 
-                sempre trabalhando com qualidade e rigor técnico.
+                I am an experienced electrician specializing in homes and buildings. 
+                I install advanced security systems, 
+                always focusing on quality and technical precision.
               </p>
               <p>
-                Minha missão é proporcionar soluções seguras e eficientes para sua casa, 
-                garantindo a proteção da sua família e o bom funcionamento de todos os 
-                equipamentos elétricos.
+                My mission is to provide safe and efficient solutions for your home, 
+                protecting your family and ensuring that all your 
+                electrical equipment works properly.
               </p>
               <p>
-                Atendo em São Raimundo Nonato-PI e região, sempre com pontualidade e preços justos. 
-                Faço orçamentos sem compromisso e ofereço garantia em todos os serviços.
+                I serve São Raimundo Nonato, PI, and the surrounding area, with punctual service and fair prices. 
+                I provide no-obligation quotes and a warranty on all services.
               </p>
             </div>
 
